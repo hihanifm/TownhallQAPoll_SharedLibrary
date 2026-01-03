@@ -1,0 +1,19 @@
+{
+  "name": "@townhall/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities for Townhall applications",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./utils/userId": "./src/utils/userId.js",
+    "./utils/dateFormat": "./src/utils/dateFormat.js"
+  },
+  "keywords": [
+    "townhall",
+    "shared",
+    "utilities"
+  ],
+  "author": "",
+  "license": "MIT"
+}
